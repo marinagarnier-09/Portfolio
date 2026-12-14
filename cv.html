@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV — Marina Garnier</title>
+<meta name="description" content="CV de Marina Garnier, étudiante en commerce international, en recherche d'un stage dans l'aéronautique et le spatial.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<!-- Mise en forme propre à cette page : tout est ici, tu peux modifier sans toucher à style.css -->
+<style>
+  .cv-title{padding:3.25rem 0 2rem}
+  .cv-title .wrap{display:grid;grid-template-columns:1.35fr 1fr;gap:3rem;align-items:start}
+  .cv-title h1{font-size:clamp(2.2rem,4.6vw,3.2rem);margin-bottom:.15em}
+  .cv-role{font-family:var(--serif);font-size:1.4rem;color:var(--accent-ink);margin:0 0 1rem}
+  .cv-section{padding:2.5rem 0 1rem;border-top:1px solid var(--line)}
+  .cv-section > .wrap > h2{margin-bottom:.25rem}
+  .cv-section .entry{border-top:0;padding:1.25rem 0 .5rem}
+  .cv-section .entry + .entry{border-top:1px dashed var(--line);padding-top:1.5rem}
+  .cv-section .entry h3{font-size:1.2rem}
+  .cv-section .entry .where{margin-bottom:.5rem}
+  .cv-section .dots{margin-bottom:.5rem}
+  .cv-skills{padding-bottom:2rem}
+  @media (max-width:820px){
+    .cv-title .wrap{grid-template-columns:1fr;gap:1.5rem}
+  }
+  @media print{
+    body{background:#fff;font-size:11pt}
+    .site-header,.site-footer,.no-print{display:none}
+    .cv-title{padding:0 0 1rem}
+    .cv-section{padding-top:1.2rem;break-inside:avoid}
+    .slip{border-style:solid}
+    @page{margin:14mm}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Marina Garnier</a>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="experiences.html">Expériences</a>
+      <a href="formations.html">Formations</a>
+      <a href="cv.html" aria-current="page">Mon CV</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===== EN-TÊTE DU CV : nom, titre, résumé, contact ===== -->
+  <section class="cv-title">
+    <div class="wrap">
+      <div>
+        <h1>Marina Garnier</h1>
+        <p class="cv-role">Étudiante en commerce international</p>
+        <p class="lead">Étudiante en commerce, avec une mineure en commerce international, à la recherche d'un stage de trois mois à partir du 5 avril 2027 chez Safran, Thales ou dans une autre entreprise de l'aéronautique et du spatial.</p>
+        <div class="actions no-print">
+          <button class="btn btn-primary" type="button" onclick="window.print()" style="font:inherit;font-weight:600;cursor:pointer">Imprimer ou enregistrer en PDF</button>
+          <a class="btn btn-ghost" href="experiences.html">Voir le détail de mes expériences</a>
+        </div>
+      </div>
+
+      <aside class="slip" aria-label="Informations de contact">
+        <h2>Contact</h2>
+        <dl>
+          <dt>Email</dt><dd><a href="mailto:marinagarnier91@gmail.com">marinagarnier91@gmail.com</a></dd>
+          <dt>Lieu</dt><dd>Massy, Île-de-France</dd>
+          <dt>Permis</dt><dd>Permis de conduire</dd>
+        </dl>
+        <p class="status">Disponible pour un stage de trois mois à partir du 5 avril 2027.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===== FORMATION ===== -->
+  <section class="cv-section">
+    <div class="wrap">
+      <h2>Formation</h2>
+
+      <article class="entry">
+        <div class="when"><strong>Sept. 2025 – aujourd'hui</strong>En cours</div>
+        <div>
+          <h3>BUT, 2e année</h3>
+          <p class="where">Université Paris-Saclay, IUT de Sceaux</p>
+          <ul class="dots">
+            <li>Études de commerce, spécialité vente et marketing.</li>
+            <li>Mineure en commerce international.</li>
+            <li>Enseignements clés : stratégie internationale et veille concurrentielle, vente et négociation, management interculturel, stratégie d'achats, communication digitale et stratégie réseaux sociaux.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="when"><strong>Sept. 2022 – juin 2025</strong>Diplôme obtenu</div>
+        <div>
+          <h3>Baccalauréat</h3>
+          <p class="where">Lycée international de Palaiseau Paris-Saclay</p>
+          <ul class="dots">
+            <li>Spécialités Langues, littératures et cultures étrangères en anglais, et sciences économiques et sociales.</li>
+            <li>Section européenne anglais.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== EXPÉRIENCE PROFESSIONNELLE ===== -->
+  <section class="cv-section">
+    <div class="wrap">
+      <h2>Expérience professionnelle</h2>
+
+      <article class="entry">
+        <div class="when"><strong>Févr. – mars 2026</strong>Stage</div>
+        <div>
+          <h3>Vendeuse</h3>
+          <p class="where">Darty, enseigne française de distribution</p>
+          <ul class="dots">
+            <li>Vente et services personnalisés.</li>
+            <li>Merchandising et logistique.</li>
+            <li>Gestion des stocks et réapprovisionnement.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="when"><strong>Juil. – août 2025</strong>Job d'été, 1 mois</div>
+        <div>
+          <h3>Assistante technique</h3>
+          <p class="where">Centre multisports</p>
+          <ul class="dots">
+            <li>Assistance auprès de l'équipe technique.</li>
+            <li>Accueil et orientation du public.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="when"><strong>Sept. – oct. 2024</strong>Emploi</div>
+        <div>
+          <h3>Équipière polyvalente</h3>
+          <p class="where">McDonald's</p>
+          <ul class="dots">
+            <li>Service client, gestion des commandes sous pression et collaboration avec les membres de l'équipe.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== PROJETS CLÉS ===== -->
+  <section class="cv-section">
+    <div class="wrap">
+      <h2>Projets clés</h2>
+
+      <article class="entry">
+        <div class="when"><strong>Projet associatif</strong></div>
+        <div>
+          <h3>Collecte de fonds pour un refuge animalier</h3>
+          <ul class="dots">
+            <li>Gestion de projet et rédaction du cahier des charges.</li>
+            <li>Conception de flyers, sollicitation de dons et collecte de fournitures pour chats.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="when"><strong>Projet d'études</strong></div>
+        <div>
+          <h3>Études de marché</h3>
+          <ul class="dots">
+            <li>Étude quantitative et qualitative sur des pâtes à base d'insectes.</li>
+            <li>Analyse SWOT du marché.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== COMPÉTENCES, LANGUES, QUALITÉS ===== -->
+  <section class="cv-section cv-skills">
+    <div class="wrap">
+      <h2>Compétences</h2>
+      <div class="cols" style="margin-top:1.25rem">
+        <div>
+          <h3>Techniques</h3>
+          <ul class="plain">
+            <li>Suite Office</li>
+            <li>Canva</li>
+            <li>Planification (diagramme de Gantt)</li>
+            <li>Analyse SWOT</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Langues</h3>
+          <ul class="plain">
+            <li>Français <span class="level">— langue maternelle</span></li>
+            <li>Anglais <span class="level">— B2</span></li>
+            <li>Espagnol <span class="level">— B1</span></li>
+            <li>Chinois <span class="level">— A2</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Qualités personnelles</h3>
+          <ul class="plain">
+            <li>Travail d'équipe</li>
+            <li>Polyvalence</li>
+            <li>Gestion du temps</li>
+            <li>Communication</li>
+            <li>Adaptabilité</li>
+            <li>Organisation</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CENTRES D'INTÉRÊT ===== -->
+  <section class="cv-section">
+    <div class="wrap">
+      <h2>Centres d'intérêt</h2>
+      <ul class="dots" style="margin-top:1rem">
+        <li>Bouldering (escalade de bloc) et Hyrox.</li>
+        <li>Randonnée (Tour du Mont-Blanc).</li>
+        <li>Arts : dessin et écriture de poèmes.</li>
+        <li>Lecture : fantasy, sciences, histoire, psychologie et business.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Marina Garnier — Portfolio réalisé dans le cadre du BUT TC, IUT de Sceaux</span>
+    <a href="mailto:marinagarnier91@gmail.com">marinagarnier91@gmail.com</a>
+  </div>
+</footer>
+
+</body>
+</html>
